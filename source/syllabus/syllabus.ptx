@@ -251,11 +251,6 @@
             Fractals
           </p>
         </li>
-        <li>
-          <p>
-            Math in Music
-          </p>
-        </li>
       </ol>
     </p>
   </subsection>
@@ -324,32 +319,32 @@
 
       <row>
         <cell>A</cell>
-        <cell>170-200</cell>
-        <cell>48-60</cell>
+        <cell>170-190</cell>
+        <cell>46-57</cell>
       </row>
 
       <row>
         <cell>B</cell>
         <cell>150-169</cell>
-        <cell>39-47</cell>
+        <cell>37-45</cell>
       </row>
 
       <row>
         <cell>C</cell>
         <cell>130-149</cell>
-        <cell>30-38</cell>
+        <cell>28-36</cell>
       </row>
 
       <row>
         <cell>D</cell>
         <cell>110-129</cell>
-        <cell>21-29</cell>
+        <cell>19-27</cell>
       </row>
 
       <row>
         <cell>F</cell>
         <cell>0-109</cell>
-        <cell>0-20</cell>
+        <cell>0-18</cell>
       </row>
 
     </tabular>
