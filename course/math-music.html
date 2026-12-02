@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: salem                          *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>The Mathematics of Music</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends decimal; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends lower-alpha; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<link rel="stylesheet" type="text/css" href="external/custom.css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Contemporary Mathematics">
+<meta property="og:title" content="Contemporary Mathematics">
+<meta property="book:title" content="Contemporary Mathematics">
+<meta name="twitter:description" content="MATH 125 01 Fall 2026">
+<meta property="og:description" content="MATH 125 01 Fall 2026">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.4';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="root-1-2.html"><span class="title">Contemporary Mathematics</span> <span class="subtitle">MATH 125 01 Fall 2026</span></a></div>
+<p class="byline">Christopher</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="fractals.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="course-notes.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><span class="next-button button disabled"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="course-documents.html" class="internal"><span class="title">Course Documents</span></a></div>
+<ul id="ptx-toc-group-course-documents" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="syllabus.html" class="internal"><span class="title">Syllabus</span></a></div>
+<ul id="ptx-toc-group-syllabus" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#instructor-info" class="internal"><span class="title">Instructor Information</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#course-info" class="internal"><span class="title">Course Information</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#course-desc" class="internal"><span class="title">Course Description</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#course-materials" class="internal"><span class="title">Course Matrials</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#online-course-comp" class="internal"><span class="title">Online Course Component</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#course-outcomes" class="internal"><span class="title">Course Outcomes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#eval" class="internal"><span class="title">Evaluatation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#grade" class="internal"><span class="title">Grading</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#tips" class="internal"><span class="title">Tips for Success</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#academic-integrity" class="internal"><span class="title">Academic Integrity Policy</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#withdrawal-policy" class="internal"><span class="title">Withdrawal Policy</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#important-dates" class="internal"><span class="title">Important Dates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#disability-statement" class="internal"><span class="title">Disability Statement</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#nondiscrimination-statement" class="internal"><span class="title">Non-Discrimination Statement</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#land-acknowledgment" class="internal"><span class="title">Land Acknowledgment Statement</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus.html#tentative-syllabus" class="internal"><span class="title">Tentative Syllabus</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="tutor-verification-third-attempt.html" class="internal"><span class="title">Tutoring Verification for Third Attempt</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="course-notes.html" class="internal"><span class="title">Notes</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-course-notes">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="basics-of-voting.html" class="internal"><span class="title">Basics of Voting</span></a></div>
+<ul id="ptx-toc-group-basics-of-voting" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-voting.html#preference-ballots-schedules" class="internal"><span class="title">Preference Ballots and Preference Schedules</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-voting.html#majority-voting-basics" class="internal"><span class="title">Majority</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-voting.html#pairwise-comparisons-condorcet" class="internal"><span class="title">Pairwise Comparisons and Condorcet Winners</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-voting.html#fairness-criteria" class="internal"><span class="title">Fairness Criteria</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-voting.html#basics-voting-mixed-examples" class="internal"><span class="title">Additional Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="choice-based-voting-methods.html" class="internal"><span class="title">Choice-based Voting Methods</span></a></div>
+<ul id="ptx-toc-group-choice-based-voting-methods" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="choice-based-voting-methods.html#plurality-voting-method" class="internal"><span class="title">Plurality Voting</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="choice-based-voting-methods.html#instant-runoff-voting-method" class="internal"><span class="title">Instant Runoff Voting</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="choice-based-voting-methods.html#approval-voting-method" class="internal"><span class="title">Approval Voting</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="choice-based-voting-methods.html#choice-methods-comparison" class="internal"><span class="title">Comparing Choice-Based Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ranked-based-voting-methods.html" class="internal"><span class="title">Ranked-Based Voting Methods</span></a></div>
+<ul id="ptx-toc-group-ranked-based-voting-methods" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ranked-based-voting-methods.html#borda-count-method" class="internal"><span class="title">Borda Count</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ranked-based-voting-methods.html#copeland-pairwise-comparison-method" class="internal"><span class="title">Copeland’s Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ranked-based-voting-methods.html#ranked-methods-comparison" class="internal"><span class="title">Comparing Ranked-Based Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="weighted-voting-and-power.html" class="internal"><span class="title">Weighted Voting and Power</span></a></div>
+<ul id="ptx-toc-group-weighted-voting-and-power" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="weighted-voting-and-power.html#weighted-voting-systems" class="internal"><span class="title">Weighted Voting Systems</span></a></div>
+<ul id="ptx-toc-group-weighted-voting-systems" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="weighted-voting-and-power.html#weighted-voting-quota-limits" class="internal"><span class="title">Limits on the Quota</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="weighted-voting-and-power.html#special-players-weighted-voting" class="internal"><span class="title">Dictators, Veto Power, and Dummies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="weighted-voting-and-power.html#coalitions-critical-players" class="internal"><span class="title">Coalitions and Critical Players</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="weighted-voting-and-power.html#banzhaf-power-index" class="internal"><span class="title">The Banzhaf Power Index</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="basics-of-apportionment.html" class="internal"><span class="title">Basics of Apportionment</span></a></div>
+<ul id="ptx-toc-group-basics-of-apportionment" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-apportionment.html#apportionment-problem-rules" class="internal"><span class="title">The Apportionment Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-apportionment.html#standard-divisor-and-quotas" class="internal"><span class="title">Standard Divisor and Standard Quotas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="basics-of-apportionment.html#quota-rule-apportionment" class="internal"><span class="title">The Quota Rule</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="quota-based-apportionment-methods.html" class="internal"><span class="title">Quota-Based Apportionment Methods</span></a></div>
+<ul id="ptx-toc-group-quota-based-apportionment-methods" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="quota-based-apportionment-methods.html#hamilton-apportionment-method" class="internal"><span class="title">Hamilton’s Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="quota-based-apportionment-methods.html#hamilton-apportionment-paradoxes" class="internal"><span class="title">Paradoxes of Hamilton’s Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="quota-based-apportionment-methods.html#lowndes-apportionment-method" class="internal"><span class="title">Lowndes’ Method</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="divisor-based-apportionment-methods.html" class="internal"><span class="title">Divisor-Based Apportionment Methods</span></a></div>
+<ul id="ptx-toc-group-divisor-based-apportionment-methods" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="divisor-based-apportionment-methods.html#jefferson-apportionment-method" class="internal"><span class="title">Jefferson’s Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="divisor-based-apportionment-methods.html#webster-apportionment-method" class="internal"><span class="title">Webster’s Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="divisor-based-apportionment-methods.html#huntington-hill-apportionment-method" class="internal"><span class="title">Huntington-Hill Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="divisor-based-apportionment-methods.html#compare-divisor-apportionment-methods" class="internal"><span class="title">Comparing the Divisor-Based Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html" class="internal"><span class="title">Graphs and Shortest Paths</span></a></div>
+<ul id="ptx-toc-group-sec-graphs-vocabulary-representations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#subsec-core-graph-vocabulary" class="internal"><span class="title">Core Vocabulary</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#subsec-real-situation-to-graph" class="internal"><span class="title">From a Real Situation to a Graph</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#subsec-reading-a-graph" class="internal"><span class="title">Reading a Graph</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#subsec-weighted-graphs-shortest-paths" class="internal"><span class="title">Weighted Graphs and Shortest Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#subsec-dijkstra-algorithm" class="internal"><span class="title">Dijkstra’s Algorithm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#subsec-shortest-paths-table" class="internal"><span class="title">Shortest Paths from a Table</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-graphs-vocabulary-representations.html#sec-graphs-vocabulary-representations-9" class="internal"><span class="title">Check Your Understanding</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html" class="internal"><span class="title">Euler and Hamiltonian Circuits</span></a></div>
+<ul id="ptx-toc-group-sec-euler-hamiltonian-paths-circuits" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-euler-vocabulary" class="internal"><span class="title">Every edge or every vertex?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-euler-tests" class="internal"><span class="title">Recognizing Euler routes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-fleury" class="internal"><span class="title">Finding an Euler route</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-eulerization" class="internal"><span class="title">When some edges must be repeated</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-hamilton-vocabulary" class="internal"><span class="title">Hamiltonian paths and circuits</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-tsp-brute-force" class="internal"><span class="title">Finding a least-weight tour</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-nearest-neighbor" class="internal"><span class="title">Counting tours and using heuristics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-euler-hamiltonian-paths-circuits.html#subsec-eh-sorted-edges" class="internal"><span class="title">Choosing the cheapest eligible edges</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-spanning-trees.html" class="internal"><span class="title">Spanning Trees</span></a></div>
+<ul id="ptx-toc-group-sec-spanning-trees" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spanning-trees.html#subsec-st-vocabulary" class="internal"><span class="title">Connecting a network</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spanning-trees.html#subsec-st-recognize-and-kruskal" class="internal"><span class="title">Recognizing and choosing a spanning tree</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spanning-trees.html#subsec-st-kruskal-example" class="internal"><span class="title">Practice</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-scheduling.html" class="internal"><span class="title">Scheduling</span></a></div>
+<ul id="ptx-toc-group-sec-scheduling" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-scheduling.html#subsec-sch-model" class="internal"><span class="title">Modeling tasks and prerequisites</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-scheduling.html#subsec-sch-schedule" class="internal"><span class="title">Schedules, Finishing Time, and Idle Time</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-scheduling.html#subsec-sch-list-processing" class="internal"><span class="title">Using a Priority List</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-scheduling.html#subsec-sch-decreasing-time" class="internal"><span class="title">The Decreasing Time Algorithm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-scheduling.html#subsec-sch-practice" class="internal"><span class="title">Practice</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-simple-and-compound-interest.html" class="internal"><span class="title">Simple and Compound Interest</span></a></div>
+<ul id="ptx-toc-group-sec-simple-and-compound-interest" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-simple-and-compound-interest.html#subsec-fin1-simple" class="internal"><span class="title">Simple Interest</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-simple-and-compound-interest.html#subsec-fin1-compound" class="internal"><span class="title">Compound Interest</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-simple-and-compound-interest.html#subsec-fin1-practice" class="internal"><span class="title">Practice and Model Selection</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-annuities-and-loans.html" class="internal"><span class="title">Annuities and Loans</span></a></div>
+<ul id="ptx-toc-group-sec-annuities-and-loans" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-annuities-and-loans.html#subsec-fin2-savings" class="internal"><span class="title">Ordinary Savings Annuities</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-annuities-and-loans.html#subsec-fin2-payout" class="internal"><span class="title">Payout Annuities</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-annuities-and-loans.html#subsec-fin2-loans" class="internal"><span class="title">Loans</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-annuities-and-loans.html#subsec-fin2-model-selection" class="internal"><span class="title">Choosing the Correct Model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-annuities-and-loans.html#subsec-fin2-multistage" class="internal"><span class="title">Multistage Problems</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sets.html" class="internal"><span class="title">Sets</span></a></div>
+<ul id="ptx-toc-group-sets" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sets.html#sets-basics" class="internal"><span class="title">Sets and Elements</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sets.html#sets-subsets" class="internal"><span class="title">Subsets and Universal Sets</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sets.html#sets-operations" class="internal"><span class="title">Union, Intersection, and Complement</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sets.html#sets-venn" class="internal"><span class="title">Venn Diagrams</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sets.html#sets-cardinality" class="internal"><span class="title">Cardinality and Two-Set Counting</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="statistics-data-and-sampling-methods.html" class="internal"><span class="title">Statistics, Data, and Sampling Methods</span></a></div>
+<ul id="ptx-toc-group-statistics-data-and-sampling-methods" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="statistics-data-and-sampling-methods.html#stats-data-introduction" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="statistics-data-and-sampling-methods.html#stats-data-populations-and-samples" class="internal"><span class="title">Populations and Samples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="statistics-data-and-sampling-methods.html#stats-data-categorizing-data" class="internal"><span class="title">Categorizing Data</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="statistics-data-and-sampling-methods.html#stats-data-sampling-methods" class="internal"><span class="title">Sampling Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="course-notes-17.html" class="internal"><span class="title">Measuring Data</span></a></div>
+<ul id="ptx-toc-group-course-notes-17" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="course-notes-17.html#course-notes-17-2" class="internal"><span class="title">Measures of Center</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="course-notes-17.html#course-notes-17-3" class="internal"><span class="title">Measures of Variation</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="course-notes-18.html" class="internal"><span class="title">Presenting Data Graphically</span></a></div>
+<ul id="ptx-toc-group-course-notes-18" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="course-notes-18.html#course-notes-18-2" class="internal"><span class="title">Frequency Tables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="course-notes-18.html#pdf-subsec-bar-chart" class="internal"><span class="title">Bar Charts</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="course-notes-18.html#math125-histograms" class="internal"><span class="title">Histograms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="course-notes-18.html#math125-box-plots" class="internal"><span class="title">Box Plots</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="probability.html" class="internal"><span class="title">Probability</span></a></div>
+<ul id="ptx-toc-group-probability" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="probability.html#basic-probability" class="internal"><span class="title">Basic Probability</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="probability.html#tables-and-complements" class="internal"><span class="title">Probability from Tables and Complements</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="probability.html#combining-events" class="internal"><span class="title">And and Or</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="probability.html#conditional-probability" class="internal"><span class="title">Conditional Probability</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="probability.html#independence" class="internal"><span class="title">Independent and Dependent Events</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="fractals.html" class="internal"><span class="title">Fractals</span></a></div>
+<ul id="ptx-toc-group-fractals" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="fractals.html#fr-iterated-fractals" class="internal"><span class="title">Iterated Fractals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="fractals.html#fr-dimension" class="internal"><span class="title">Fractal Dimension</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="fractals.html#fr-recursive-sequences" class="internal"><span class="title">Recursive Sequences</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="fractals.html#fr-mandelbrot-sequence" class="internal"><span class="title">The Mandelbrot Sequence</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="fractals.html#fr-sequence-behavior" class="internal"><span class="title">Long-Term Behavior and the Mandelbrot Set</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="math-music.html" class="internal"><span class="title">The Mathematics of Music</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-math-music">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-pitch" class="internal"><span class="title">From a Vibration to a Note</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-scales" class="internal"><span class="title">Finding Notes and Scales on a Keyboard</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-intervals" class="internal"><span class="title">Hearing an Interval</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-fifths" class="internal"><span class="title">Building a Scale with Fifths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-temperament" class="internal"><span class="title">Tuning in Equal Steps</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-keyboard-fibonacci" class="internal"><span class="title">Fibonacci Numbers on the Keyboard</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="math-music.html#music-rhythm-form" class="internal"><span class="title">Fibonacci Rhythms and Musical Form</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="math-music">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Mathematics of Music</span>
+</h1>
+<section class="subsection" id="music-pitch">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">From a Vibration to a Note</span>
+</h2>
+<div class="para" id="music-pitch-2">Pluck a guitar string and it moves back and forth. A microphone picks up the resulting changes in air pressure. The graph of a steady tone shows a pattern repeating over time.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-pitch-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="music-def-frequency"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">379</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Frequency.</span>
+</h3>
+<div class="para" id="music-def-frequency-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-frequency-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 379: Frequency"><a tabindex="-1" href="#music-def-frequency" title="Copy heading and permalink for Definition 379: Frequency" aria-label="Copy heading and permalink for Definition 379: Frequency">🔗</a></div>
+</article>
+<article class="definition definition-like" id="music-def-pitch"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">380</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Pitch.</span>
+</h3>
+<div class="para" id="music-def-pitch-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-pitch-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 380: Pitch"><a tabindex="-1" href="#music-def-pitch" title="Copy heading and permalink for Definition 380: Pitch" aria-label="Copy heading and permalink for Definition 380: Pitch">🔗</a></div>
+</article>
+<article class="assemblage assemblage-like" id="music-count-cycles"><h3 class="heading"><span class="title">Counting cycles.</span></h3>
+<div class="para" id="music-count-cycles-2">Trace one cycle from a crest to the next crest. Frequency in hertz (Hz) equals the number of complete cycles divided by the elapsed time in seconds. A higher frequency gives a higher pitch for a pure tone.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-count-cycles-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Counting cycles"><a tabindex="-1" href="#music-count-cycles" title="Copy heading and permalink for Assemblage: Counting cycles" aria-label="Copy heading and permalink for Assemblage: Counting cycles">🔗</a></div>
+</article>
+<figure class="figure figure-like" id="music-fig-waves"><div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;">
+<img src="external/images/music-waves.png" class="contained" alt="Two sound waves on a shared time scale from 0 to 10 milliseconds."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="music-fig-waves-2-description" style="width: 88.89%; margin-left: 5.56%;">
+<div class="para" id="music-fig-waves-2-2-1">Tone A starts on its midline moving upward and returns there moving upward at 5 and 10 milliseconds. Tone B starts the same way and returns there moving upward at about 3.33, 6.67, and 10 milliseconds. Both waves reach the same height above their respective midlines.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-fig-waves-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">381<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Two pure tones recorded over the same 10 milliseconds (0.010 seconds).<div class="autopermalink" aria-hidden="true" data-description="Figure 381"><a tabindex="-1" href="#music-fig-waves" title="Copy heading and permalink for Figure 381" aria-label="Copy heading and permalink for Figure 381">🔗</a></div></figcaption>
+</figure>
+<article class="example example-like" id="music-ex-waveforms"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">382</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Reading a recording.</span>
+</h3>
+<div class="para logical" id="music-ex-waveforms-2">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-waveforms-2-1">
+<li id="music-ex-waveforms-2-1-1">
+<div class="para" id="music-ex-waveforms-2-1-1-1">How many complete cycles does each tone make in the recording? Find each frequency in hertz.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-waveforms-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-waveforms-2-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-waveforms-2-1-2">
+<div class="para" id="music-ex-waveforms-2-1-2-1">Which tone would sound higher? Describe one feature of the graph that supports your answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-waveforms-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-waveforms-2-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-waveforms-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 382: Reading a recording"><a tabindex="-1" href="#music-ex-waveforms" title="Copy heading and permalink for Example 382: Reading a recording" aria-label="Copy heading and permalink for Example 382: Reading a recording">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-tuning-a"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">383</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Three notes named A.</span>
+</h3>
+<div class="para" id="music-ex-tuning-a-2">A tuning fork plays A4 at 440 Hz. Moving up one octave doubles the frequency. Moving down one octave halves it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-tuning-a-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-tuning-a-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-tuning-a-3-1">
+<li id="music-ex-tuning-a-3-1-1">
+<div class="para" id="music-ex-tuning-a-3-1-1-1">Find the frequencies of A3 and A5, the notes one octave below and above A4.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-tuning-a-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-tuning-a-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-tuning-a-3-1-2">
+<div class="para" id="music-ex-tuning-a-3-1-2-1">Find the increase in hertz for each upward octave. What stays the same about the two changes?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-tuning-a-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-tuning-a-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-tuning-a-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 383: Three notes named A"><a tabindex="-1" href="#music-ex-tuning-a" title="Copy heading and permalink for Example 383: Three notes named A" aria-label="Copy heading and permalink for Example 383: Three notes named A">🔗</a></div>
+</article>
+<div class="para" id="music-pitch-9">Watch Patrick Reynolds, <a class="external" href="https://www.youtube.com/watch?v=TGAB-0ZDVZY" target="_blank">Math of Musical Scales, Part 1</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-pitch-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: From a Vibration to a Note"><a tabindex="-1" href="#music-pitch" title="Copy heading and permalink for Subsection: From a Vibration to a Note" aria-label="Copy heading and permalink for Subsection: From a Vibration to a Note">🔗</a></div>
+</section>
+<section class="subsection" id="music-scales">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding Notes and Scales on a Keyboard</span>
+</h2>
+<div class="para" id="music-scales-2">A written note can tell a musician which pitch to play and how long to hold it. On a piano, pitches rise from left to right. The white keys cycle through seven letter names. The number in C4 identifies its octave. C4 is middle C.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-scales-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="music-def-half-step"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">384</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Half Step.</span>
+</h3>
+<div class="para" id="music-def-half-step-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-half-step-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 384: Half Step"><a tabindex="-1" href="#music-def-half-step" title="Copy heading and permalink for Definition 384: Half Step" aria-label="Copy heading and permalink for Definition 384: Half Step">🔗</a></div>
+</article>
+<article class="definition definition-like" id="music-def-scale"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">385</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Scale.</span>
+</h3>
+<div class="para" id="music-def-scale-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-scale-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 385: Scale"><a tabindex="-1" href="#music-def-scale" title="Copy heading and permalink for Definition 385: Scale" aria-label="Copy heading and permalink for Definition 385: Scale">🔗</a></div>
+</article>
+<figure class="figure figure-like" id="music-fig-keyboard"><div class="image-box" style="width: 85%; margin-left: 7.5%; margin-right: 7.5%;">
+<img src="external/images/music-keyboard.png" class="contained" alt="Piano keys from C4 through C5, with the white keys labeled."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="music-fig-keyboard-2-description" style="width: 94.12%; margin-left: 2.94%;">
+<div class="para" id="music-fig-keyboard-2-2-1">The white keys, left to right, are C4, D4, E4, F4, G4, A4, B4, and C5. Black keys sit between C and D, D and E, F and G, G and A, and A and B.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-fig-keyboard-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">386<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A piano keyboard from middle C to the next C.<div class="autopermalink" aria-hidden="true" data-description="Figure 386"><a tabindex="-1" href="#music-fig-keyboard" title="Copy heading and permalink for Figure 386" aria-label="Copy heading and permalink for Figure 386">🔗</a></div></figcaption>
+</figure>
+<article class="assemblage assemblage-like" id="music-major-pattern"><h3 class="heading"><span class="title">Steps on a piano.</span></h3>
+<div class="para" id="music-major-pattern-2">A move to the very next key, white or black, is a half step (H). A whole step (W) spans two half steps. A sharp (♯) raises a note by one half step. A flat (♭) lowers it by one half step.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-major-pattern-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="music-major-pattern-3">Every major scale follows the step pattern <span class="process-math">\(\mathrm{W\;W\;H\;W\;W\;W\;H}\)</span> from its starting note to the octave above.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-major-pattern-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Steps on a piano"><a tabindex="-1" href="#music-major-pattern" title="Copy heading and permalink for Assemblage: Steps on a piano" aria-label="Copy heading and permalink for Assemblage: Steps on a piano">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-keys"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">387</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">One key, two names.</span>
+</h3>
+<div class="para logical" id="music-ex-keys-2">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-keys-2-1">
+<li id="music-ex-keys-2-1-1">
+<div class="para" id="music-ex-keys-2-1-1-1">Mark F♯ and G♭ on the picture. How many keys did you mark? Explain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-keys-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-keys-2-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-keys-2-1-2">
+<div class="para" id="music-ex-keys-2-1-2-1">Which two pairs of neighboring white keys are only a half step apart?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-keys-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-keys-2-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-keys-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 387: One key, two names"><a tabindex="-1" href="#music-ex-keys" title="Copy heading and permalink for Example 387: One key, two names" aria-label="Copy heading and permalink for Example 387: One key, two names">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-major"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">388</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Move the scale to G.</span>
+</h3>
+<div class="para logical" id="music-ex-major-2">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-major-2-1">
+<li id="music-ex-major-2-1-1">
+<div class="para" id="music-ex-major-2-1-1-1">Play or trace the white keys from C4 to C5. Write the seven step sizes in order. Which scale did you play?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-major-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-major-2-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-major-2-1-2">
+<div class="para" id="music-ex-major-2-1-2-1">Now start on G and use the same step sizes. Name all eight notes up to the next G, using each letter in order. Which note needs a sharp, and why?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-major-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-major-2-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-major-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 388: Move the scale to G"><a tabindex="-1" href="#music-ex-major" title="Copy heading and permalink for Example 388: Move the scale to G" aria-label="Copy heading and permalink for Example 388: Move the scale to G">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsection: Finding Notes and Scales on a Keyboard"><a tabindex="-1" href="#music-scales" title="Copy heading and permalink for Subsection: Finding Notes and Scales on a Keyboard" aria-label="Copy heading and permalink for Subsection: Finding Notes and Scales on a Keyboard">🔗</a></div>
+</section>
+<section class="subsection" id="music-intervals">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Hearing an Interval</span>
+</h2>
+<div class="para" id="music-intervals-2">Sing the first two notes of a familiar tune. Someone else can start the tune higher and still sing the same interval. We can describe that pitch relationship with a ratio.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-intervals-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="music-def-interval"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">389</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Interval.</span>
+</h3>
+<div class="para" id="music-def-interval-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-interval-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 389: Interval"><a tabindex="-1" href="#music-def-interval" title="Copy heading and permalink for Definition 389: Interval" aria-label="Copy heading and permalink for Definition 389: Interval">🔗</a></div>
+</article>
+<article class="definition definition-like" id="music-def-harmonic"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">390</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Harmonic.</span>
+</h3>
+<div class="para" id="music-def-harmonic-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-harmonic-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 390: Harmonic"><a tabindex="-1" href="#music-def-harmonic" title="Copy heading and permalink for Definition 390: Harmonic" aria-label="Copy heading and permalink for Definition 390: Harmonic">🔗</a></div>
+</article>
+<article class="assemblage assemblage-like" id="music-pure-ratios"><h3 class="heading"><span class="title">Frequency ratios.</span></h3>
+<div class="para" id="music-pure-ratios-2">Throughout these notes, divide the higher frequency by the lower frequency. These are some exact ratios used in just intonation, a way to tune notes using simple whole-number ratios.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-pure-ratios-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b0 r0 l0 t0 lines">Major third</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Perfect fourth</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Perfect fifth</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Octave</th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(5/4\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(4/3\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(3/2\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(2/1\)</span></td>
+</tr>
+</table></div>
+<div class="para" id="music-pure-ratios-4">When both waves complete a whole number of cycles, their combined pattern repeats. Small whole-number ratios give short repeating patterns.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-pure-ratios-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Frequency ratios"><a tabindex="-1" href="#music-pure-ratios" title="Copy heading and permalink for Assemblage: Frequency ratios" aria-label="Copy heading and permalink for Assemblage: Frequency ratios">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-listen"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">391</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Listen to a fifth and a tritone.</span>
+</h3>
+<div class="para" id="music-ex-listen-2">Play <a class="external" href="https://www.youtube.com/watch?v=cyW5z-M2yzw&amp;t=0s" target="_blank">3Blue1Brown, Music and Measure Theory</a>, from 0:00 to 5:00. Listen for a 220 Hz tone paired with a tone <span class="process-math">\(3/2\)</span> times as fast (a fifth) and with one <span class="process-math">\(\sqrt{2}\)</span> times as fast (a tritone, or six equal half steps).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-listen-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-listen-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-listen-3-1">
+<li id="music-ex-listen-3-1-1">
+<div class="para" id="music-ex-listen-3-1-1-1">Calculate the higher frequency in each pair. Round to the nearest hundredth of a hertz if needed.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-listen-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-listen-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-listen-3-1-2">
+<div class="para" id="music-ex-listen-3-1-2-1">For the fifth, how many cycles of the higher tone fit exactly into two cycles of the lower tone? Describe how the two pairs sound to you.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-listen-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-listen-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-listen-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 391: Listen to a fifth and a tritone"><a tabindex="-1" href="#music-ex-listen" title="Copy heading and permalink for Example 391: Listen to a fifth and a tritone" aria-label="Copy heading and permalink for Example 391: Listen to a fifth and a tritone">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-harmonics"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">392</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two notes share a harmonic.</span>
+</h3>
+<div class="para" id="music-ex-harmonics-2">An ideal string can sound at its fundamental frequency <span class="process-math">\(f\)</span> and at harmonics <span class="process-math">\(2f,3f,4f,\ldots\text{.}\)</span> Fourier analysis separates a periodic sound into simple waves. Their relative strengths help us tell a violin from a flute playing the same note.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-harmonics-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-harmonics-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-harmonics-3-1">
+<li id="music-ex-harmonics-3-1-1">
+<div class="para" id="music-ex-harmonics-3-1-1-1">Two strings have fundamentals of 240 Hz and 320 Hz. List the first four harmonics of each string, counting the fundamental as the first.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-harmonics-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-harmonics-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-harmonics-3-1-2">
+<div class="para" id="music-ex-harmonics-3-1-2-1">Circle the lowest shared frequency. Which harmonic is it for each string? Name the interval between the fundamentals.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-harmonics-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-harmonics-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-harmonics-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 392: Two notes share a harmonic"><a tabindex="-1" href="#music-ex-harmonics" title="Copy heading and permalink for Example 392: Two notes share a harmonic" aria-label="Copy heading and permalink for Example 392: Two notes share a harmonic">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsection: Hearing an Interval"><a tabindex="-1" href="#music-intervals" title="Copy heading and permalink for Subsection: Hearing an Interval" aria-label="Copy heading and permalink for Subsection: Hearing an Interval">🔗</a></div>
+</section>
+<section class="subsection" id="music-fifths">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Building a Scale with Fifths</span>
+</h2>
+<div class="para" id="music-fifths-2">A musician can find a new note by marking a position on a string. A second way to find notes is to tune one string to a pure fifth above another. Both methods use ratios.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-fifths-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="assemblage assemblage-like" id="music-string-length"><h3 class="heading"><span class="title">Shortening a string.</span></h3>
+<div class="para" id="music-string-length-2">Keep the tension and mass per unit length fixed. For an ideal string, the fundamental frequency is inversely proportional to its vibrating length.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-string-length-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-string-length-3">
+<div class="displaymath process-math" id="music-string-length-3-1">
+\begin{equation*}
+\dfrac{f_{\mathrm{new}}}{f_{\mathrm{original}}}=\dfrac{L_{\mathrm{original}}}{L_{\mathrm{new}}}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-string-length-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Shortening a string"><a tabindex="-1" href="#music-string-length" title="Copy heading and permalink for Assemblage: Shortening a string" aria-label="Copy heading and permalink for Assemblage: Shortening a string">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-string"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">393</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Where should the string stop?</span>
+</h3>
+<div class="para" id="music-ex-string-2">A 60 cm string plays A3 at 220 Hz when its full length vibrates.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-string-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-string-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-string-3-1">
+<li id="music-ex-string-3-1-1">
+<div class="para" id="music-ex-string-3-1-1-1">Press the string against the fingerboard so that 40 cm vibrates. Find the new frequency and name its interval above A3.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-string-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-string-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-string-3-1-2">
+<div class="para" id="music-ex-string-3-1-2-1">How much of the original string should vibrate for the note to sound one octave above A3?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-string-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-string-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-string-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 393: Where should the string stop?"><a tabindex="-1" href="#music-ex-string" title="Copy heading and permalink for Example 393: Where should the string stop?" aria-label="Copy heading and permalink for Example 393: Where should the string stop?">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-stacking"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">394</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Stack two pure fifths.</span>
+</h3>
+<div class="para" id="music-ex-stacking-2">Start again at A3 (220 Hz). The first fifth up brings you to E4. The next brings you to B4.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-stacking-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-stacking-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-stacking-3-1">
+<li id="music-ex-stacking-3-1-1">
+<div class="para" id="music-ex-stacking-3-1-1-1">Find the frequencies of E4 and B4 by multiplying by <span class="process-math">\(3/2\)</span> at each step.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-stacking-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-stacking-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-stacking-3-1-2">
+<div class="para" id="music-ex-stacking-3-1-2-1">Bring B4 down one octave to B3. What frequency did you get? What is the frequency ratio from A3 to B3?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-stacking-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-stacking-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-stacking-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 394: Stack two pure fifths"><a tabindex="-1" href="#music-ex-stacking" title="Copy heading and permalink for Example 394: Stack two pure fifths" aria-label="Copy heading and permalink for Example 394: Stack two pure fifths">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-fifths-octaves"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">395</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Do the fifths come full circle?</span>
+</h3>
+<div class="para" id="music-ex-fifths-octaves-2">On a piano, a perfect fifth spans seven half steps. Twelve such jumps span as many half steps as seven octaves. Compare the two routes when every fifth is pure.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-fifths-octaves-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-fifths-octaves-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-fifths-octaves-3-1">
+<li id="music-ex-fifths-octaves-3-1-1">
+<div class="para" id="music-ex-fifths-octaves-3-1-1-1">Compute the multipliers <span class="process-math">\((3/2)^{12}\)</span> and <span class="process-math">\(2^7\text{.}\)</span> If both routes start at the same frequency, which route ends higher?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-fifths-octaves-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-fifths-octaves-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-fifths-octaves-3-1-2">
+<div class="para" id="music-ex-fifths-octaves-3-1-2-1">Could <em class="emphasis">any</em> positive number of pure fifths equal a whole number of octaves? If <span class="process-math">\((3/2)^n=2^m\text{,}\)</span> multiply by <span class="process-math">\(2^n\text{.}\)</span> Is each side odd or even?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-fifths-octaves-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-fifths-octaves-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-fifths-octaves-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 395: Do the fifths come full circle?"><a tabindex="-1" href="#music-ex-fifths-octaves" title="Copy heading and permalink for Example 395: Do the fifths come full circle?" aria-label="Copy heading and permalink for Example 395: Do the fifths come full circle?">🔗</a></div>
+</article>
+<div class="para" id="music-fifths-7">Watch Patrick Reynolds, <a class="external" href="https://www.youtube.com/watch?v=ylDWgG7pgxw" target="_blank">Math of Musical Scales, Part 2</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-fifths-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Building a Scale with Fifths"><a tabindex="-1" href="#music-fifths" title="Copy heading and permalink for Subsection: Building a Scale with Fifths" aria-label="Copy heading and permalink for Subsection: Building a Scale with Fifths">🔗</a></div>
+</section>
+<section class="subsection" id="music-temperament">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Tuning in Equal Steps</span>
+</h2>
+<div class="para" id="music-temperament-2">A keyboard maker wants a melody to keep its intervals when a performer moves it to a different starting key. One way to do this is to give every half step the same frequency multiplier.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-temperament-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="music-def-equal-temperament"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">396</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Equal Temperament.</span>
+</h3>
+<div class="para" id="music-def-equal-temperament-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-equal-temperament-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 396: Equal Temperament"><a tabindex="-1" href="#music-def-equal-temperament" title="Copy heading and permalink for Definition 396: Equal Temperament" aria-label="Copy heading and permalink for Definition 396: Equal Temperament">🔗</a></div>
+</article>
+<article class="assemblage assemblage-like" id="music-equal-formula"><h3 class="heading"><span class="title">Twelve equal steps in an octave.</span></h3>
+<div class="para" id="music-equal-formula-2">If each step multiplies frequency by <span class="process-math">\(r\text{,}\)</span> then twelve steps multiply it by <span class="process-math">\(r^{12}=2\text{.}\)</span> One half step therefore multiplies frequency by <span class="process-math">\(r=2^{1/12}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-equal-formula-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-equal-formula-3">
+<div class="displaymath process-math" id="music-equal-formula-3-1">
+\begin{equation*}
+f=f_{\mathrm{start}}\,2^{n/12}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-equal-formula-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="music-equal-formula-4">Count <span class="process-math">\(n\)</span> in half steps from the starting note. Use a positive number going up and a negative number going down.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-equal-formula-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Twelve equal steps in an octave"><a tabindex="-1" href="#music-equal-formula" title="Copy heading and permalink for Assemblage: Twelve equal steps in an octave" aria-label="Copy heading and permalink for Assemblage: Twelve equal steps in an octave">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-equal-fifth"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">397</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Set a digital tuner.</span>
+</h3>
+<div class="para" id="music-ex-equal-fifth-2">Use A4 = 440 Hz and keep full precision until your final answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-equal-fifth-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-equal-fifth-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-equal-fifth-3-1">
+<li id="music-ex-equal-fifth-3-1-1">
+<div class="para" id="music-ex-equal-fifth-3-1-1-1">Find G4, two half steps below A4, and E5, seven half steps above A4. Round to the nearest hundredth of a hertz.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-equal-fifth-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-equal-fifth-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-equal-fifth-3-1-2">
+<div class="para" id="music-ex-equal-fifth-3-1-2-1">What frequency would a <em class="emphasis">pure</em> fifth above A4 have? Which tuning gives the higher E5, and by how many hertz?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-equal-fifth-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-equal-fifth-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-equal-fifth-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 397: Set a digital tuner"><a tabindex="-1" href="#music-ex-equal-fifth" title="Copy heading and permalink for Example 397: Set a digital tuner" aria-label="Copy heading and permalink for Example 397: Set a digital tuner">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-other-divisions"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">398</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Why choose twelve steps?</span>
+</h3>
+<div class="para" id="music-ex-other-divisions-2">With <span class="process-math">\(N\)</span> equal steps per octave, <span class="process-math">\(k\)</span> steps give the ratio <span class="process-math">\(2^{k/N}\text{.}\)</span> A pure fifth occupies about 0.58496 of an octave on this scale, since <span class="process-math">\(2^{0.58496}\approx3/2\text{.}\)</span> Continued fractions give a way to find nearby fractions <span class="process-math">\(k/N\text{.}\)</span> Try these three candidates.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-other-divisions-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b0 r0 l0 t0 lines">Steps per octave <span class="process-math">\(N\)</span>
+</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Steps up <span class="process-math">\(k\)</span>
+</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Ratio <span class="process-math">\(2^{k/N}\)</span>
+</th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">5</td>
+<td class="c m b0 r0 l0 t0 lines">3</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">12</td>
+<td class="c m b0 r0 l0 t0 lines">7</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">53</td>
+<td class="c m b0 r0 l0 t0 lines">31</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="para logical" id="music-ex-other-divisions-4">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-other-divisions-4-1">
+<li id="music-ex-other-divisions-4-1-1">
+<div class="para" id="music-ex-other-divisions-4-1-1-1">Complete the last column to five decimal places. Which ratio is closest to <span class="process-math">\(3/2\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-other-divisions-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-other-divisions-4-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-other-divisions-4-1-2">
+<div class="para" id="music-ex-other-divisions-4-1-2-1">What would a keyboard maker gain, and what would a performer have to learn, by using 53 keys per octave?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-other-divisions-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-other-divisions-4-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-other-divisions-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 398: Why choose twelve steps?"><a tabindex="-1" href="#music-ex-other-divisions" title="Copy heading and permalink for Example 398: Why choose twelve steps?" aria-label="Copy heading and permalink for Example 398: Why choose twelve steps?">🔗</a></div>
+</article>
+<div class="para" id="music-temperament-7">Watch Patrick Reynolds, <a class="external" href="https://www.youtube.com/watch?v=DbBaaob9_gI" target="_blank">Math of Musical Scales, Part 3</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-temperament-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Tuning in Equal Steps"><a tabindex="-1" href="#music-temperament" title="Copy heading and permalink for Subsection: Tuning in Equal Steps" aria-label="Copy heading and permalink for Subsection: Tuning in Equal Steps">🔗</a></div>
+</section>
+<section class="subsection" id="music-keyboard-fibonacci">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Fibonacci Numbers on the Keyboard</span>
+</h2>
+<article class="definition definition-like" id="music-def-fibonacci"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">399</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Fibonacci Sequence.</span>
+</h3>
+<div class="para" id="music-def-fibonacci-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-fibonacci-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 399: Fibonacci Sequence"><a tabindex="-1" href="#music-def-fibonacci" title="Copy heading and permalink for Definition 399: Fibonacci Sequence" aria-label="Copy heading and permalink for Definition 399: Fibonacci Sequence">🔗</a></div>
+</article>
+<div class="para" id="music-keyboard-fibonacci-3">Start with <span class="process-math">\(1,1\)</span> and add the previous two terms to get the next term. In symbols, <span class="process-math">\(F_1=F_2=1\)</span> and <span class="process-math">\(F_n=F_{n-1}+F_{n-2}\)</span> for <span class="process-math">\(n\ge 3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-keyboard-fibonacci-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="music-ex-key-counts"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">400</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">What are you counting?</span>
+</h3>
+<div class="para" id="music-ex-key-counts-2">Write the first eight Fibonacci numbers. Then look again at the piano keys.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-key-counts-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;">
+<img src="external/music/music-keyboard.png" class="contained" alt="Keyboard from C4 to C5 with both C keys included."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="music-ex-key-counts-3-description" style="width: 114.29%; margin-left: -7.14%;">
+<div class="para" id="music-ex-key-counts-3-2-1">Eight white keys are labeled C4, D4, E4, F4, G4, A4, B4, C5. Black keys appear in a group of two and a group of three.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-key-counts-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<div class="para logical" id="music-ex-key-counts-4">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-key-counts-4-1">
+<li id="music-ex-key-counts-4-1-1">
+<div class="para" id="music-ex-key-counts-4-1-1-1">Count the keys in each black-key group, all the black keys, and all the white keys. Include both C keys. Which Fibonacci additions can you see?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-key-counts-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-key-counts-4-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-key-counts-4-1-2">
+<div class="para" id="music-ex-key-counts-4-1-2-1">Complete the table. Notes separated by whole octaves belong to the same pitch class. Count C4 and C5 once in the middle column. In the last column, count both ends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-key-counts-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-key-counts-4-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-key-counts-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b0 r0 l0 t0 lines">Scale</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Pitch classes</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">Keys played, C through C</th>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">C major pentatonic (C, D, E, G, A)</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">C major (a diatonic scale, white keys)</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="c m b0 r0 l0 t0 lines">Chromatic (every key)</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="para" id="music-ex-key-counts-6">How could one pianist count 12 and another count 13 while looking at the same octave?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-key-counts-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 400: What are you counting?"><a tabindex="-1" href="#music-ex-key-counts" title="Copy heading and permalink for Example 400: What are you counting?" aria-label="Copy heading and permalink for Example 400: What are you counting?">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-sixths"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">401</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Two sixths in just intonation.</span>
+</h3>
+<div class="para" id="music-ex-sixths-2">For this instrument use C4 = 264 Hz, E4 = 330 Hz, A4 = 440 Hz, and C5 = 528 Hz.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-sixths-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-sixths-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-sixths-3-1">
+<li id="music-ex-sixths-3-1-1">
+<div class="para" id="music-ex-sixths-3-1-1-1">Find the upper-to-lower frequency ratio for the major sixth C4 to A4 and the minor sixth E4 to C5. Which consecutive Fibonacci numbers appear?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-sixths-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-sixths-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-sixths-3-1-2">
+<div class="para" id="music-ex-sixths-3-1-2-1">On an equal-tempered piano, C4 to A4 spans nine half steps. Calculate its ratio. How close is it to the pure major sixth?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-sixths-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-sixths-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-sixths-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 401: Two sixths in just intonation"><a tabindex="-1" href="#music-ex-sixths" title="Copy heading and permalink for Example 401: Two sixths in just intonation" aria-label="Copy heading and permalink for Example 401: Two sixths in just intonation">🔗</a></div>
+</article>
+<div class="para" id="music-keyboard-fibonacci-6">Keyboard counts and sixths adapted from TeacherVision, <a class="external" href="https://www.teachervision.com/logic-problem-solving/math-music-fibonacci-sequence" target="_blank">Math and Music: Fibonacci Sequence</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-keyboard-fibonacci-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Fibonacci Numbers on the Keyboard"><a tabindex="-1" href="#music-keyboard-fibonacci" title="Copy heading and permalink for Subsection: Fibonacci Numbers on the Keyboard" aria-label="Copy heading and permalink for Subsection: Fibonacci Numbers on the Keyboard">🔗</a></div>
+</section>
+<section class="subsection" id="music-rhythm-form">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Fibonacci Rhythms and Musical Form</span>
+</h2>
+<div class="para" id="music-rhythm-form-2">Keep a steady beat. Tap once for each new sound. A short sound (S) lasts one beat and a long sound (L) lasts two. Try <span class="process-math">\(\mathrm{SL}\)</span> and <span class="process-math">\(\mathrm{LS}\)</span> on the same pitch. Both fill three beats. Notice where the second tap falls in each rhythm.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-rhythm-form-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="music-ex-rhythms"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">402</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">How many rhythms fit?</span>
+</h3>
+<div class="para" id="music-ex-rhythms-2">Make rhythms of exactly <span class="process-math">\(n\)</span> beats using only S and L, with no rests. Order matters. Let <span class="process-math">\(R_n\)</span> count the possible rhythms. Count the empty rhythm as one way to fill zero beats.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-rhythms-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-rhythms-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-rhythms-3-1">
+<li id="music-ex-rhythms-3-1-1">
+<div class="para" id="music-ex-rhythms-3-1-1-1">List every four-beat rhythm. Group them by the length of the last sound.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-rhythms-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-rhythms-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-rhythms-3-1-2">
+<div class="para" id="music-ex-rhythms-3-1-2-1">Remove the last sound from each group. How many beats remain in each case? Use that observation to explain why <span class="process-math">\(R_n=R_{n-1}+R_{n-2}\)</span> for <span class="process-math">\(n\ge2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-rhythms-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-rhythms-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="music-ex-rhythms-3-1-3">
+<div class="para" id="music-ex-rhythms-3-1-3-1">Complete the table. Predict how many rhythms fill eight beats without listing them all.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-rhythms-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#music-ex-rhythms-3-1-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-rhythms-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr class="header-horizontal">
+<th scope="col" class="c m b0 r0 l0 t0 lines">Beats <span class="process-math">\(n\)</span>
+</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">0</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">1</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">2</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">3</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">4</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">5</th>
+<th scope="col" class="c m b0 r0 l0 t0 lines">6</th>
+</tr>
+<tr>
+<th scope="row" class="c m b0 r0 l0 t0 lines">Rhythms <span class="process-math">\(R_n\)</span>
+</th>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="c m b0 r0 l0 t0 lines">1</td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+<td class="c m b0 r0 l0 t0 lines"></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 402: How many rhythms fit?"><a tabindex="-1" href="#music-ex-rhythms" title="Copy heading and permalink for Example 402: How many rhythms fit?" aria-label="Copy heading and permalink for Example 402: How many rhythms fit?">🔗</a></div>
+</article>
+<article class="definition definition-like" id="music-def-golden-ratio"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">403</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Golden Ratio.</span>
+</h3>
+<div class="para" id="music-def-golden-ratio-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-def-golden-ratio-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 403: Golden Ratio"><a tabindex="-1" href="#music-def-golden-ratio" title="Copy heading and permalink for Definition 403: Golden Ratio" aria-label="Copy heading and permalink for Definition 403: Golden Ratio">🔗</a></div>
+</article>
+<article class="assemblage assemblage-like" id="music-golden-form"><h3 class="heading"><span class="title">Proportions of a piece.</span></h3>
+<div class="para" id="music-golden-form-2">Divide a Fibonacci number by the one before it. As the sequence continues, these ratios approach <span class="process-math">\(\varphi=\dfrac{1+\sqrt{5}}{2}\approx1.618\text{.}\)</span> A composer can deliberately choose section lengths in similar proportions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-golden-form-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Proportions of a piece"><a tabindex="-1" href="#music-golden-form" title="Copy heading and permalink for Assemblage: Proportions of a piece" aria-label="Copy heading and permalink for Assemblage: Proportions of a piece">🔗</a></div>
+</article>
+<article class="example example-like" id="music-ex-entrance"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">404</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">When should the second instrument enter?</span>
+</h3>
+<div class="para" id="music-ex-entrance-2">A composer plans a 34-measure duet. The flute plays alone for the first 21 measures. Then the cello joins it for the rest of the piece.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-entrance-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="music-ex-entrance-3">
+<ol class="lower-alpha" style="list-style: ptx-marker-2;" id="music-ex-entrance-3-1">
+<li id="music-ex-entrance-3-1-1">
+<div class="para" id="music-ex-entrance-3-1-1-1">How long is each section? Compare the whole piece divided by the longer section with the longer section divided by the shorter. How close are both ratios to <span class="process-math">\(\varphi\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-entrance-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#music-ex-entrance-3-1-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="music-ex-entrance-3-1-2">
+<div class="para" id="music-ex-entrance-3-1-2-1">Design a 21-measure version with a longer opening and a similar division. After how many measures should the cello enter? Explain your choice.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-entrance-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#music-ex-entrance-3-1-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#music-ex-entrance-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 404: When should the second instrument enter?"><a tabindex="-1" href="#music-ex-entrance" title="Copy heading and permalink for Example 404: When should the second instrument enter?" aria-label="Copy heading and permalink for Example 404: When should the second instrument enter?">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsection: Fibonacci Rhythms and Musical Form"><a tabindex="-1" href="#music-rhythm-form" title="Copy heading and permalink for Subsection: Fibonacci Rhythms and Musical Form" aria-label="Copy heading and permalink for Subsection: Fibonacci Rhythms and Musical Form">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section: The Mathematics of Music"><a tabindex="-1" href="#math-music" title="Copy heading and permalink for Section: The Mathematics of Music" aria-label="Copy heading and permalink for Section: The Mathematics of Music">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="fractals.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><span class="next-button button disabled"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
