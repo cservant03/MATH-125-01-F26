@@ -1271,3 +1271,35 @@ a.mathjax-link {
 #fr-ex-membership ol > li {
   padding-bottom: .8in;
 }
+
+#frfu-ex-complex-calculations ol > li {
+  padding-bottom: 1.7in;
+}
+
+#frfu-ex-triple ol > li {
+  padding-bottom: 0.7in;
+}
+
+#frfu-ex-halving ol > li {
+  padding-bottom: 0.7in;
+}
+
+#frfu-ex-complex-multiplier ol > li {
+  padding-bottom: 1in;
+}
+
+#frfu-ex-complex-repeat ol > li {
+  padding-bottom: 1in;
+}
+
+#frfu-ex-mandelbrot-real ol > li {
+  padding-bottom: 1in;
+}
+
+#frfu-ex-mandelbrot-complex ol > li {
+  padding-bottom: 1in;
+}
+
+#frfu-ex-orbits-low ol > li {
+  padding-bottom: 0.2in;
+}

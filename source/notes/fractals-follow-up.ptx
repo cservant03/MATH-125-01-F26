@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section>
+  <title>Fractals Follow-Up</title>
+
+  <subsection xml:id="frfu-calculations">
+    <title>Complex Number Calculations</title>
+
+    <example xml:id="frfu-ex-complex-calculations">
+      <title>Operations with Complex Numbers</title>
+      <p>
+        Evaluate each expression. Give exact answers in <m>a+bi</m> form.
+        <ol marker="(a)" cols = "2">
+          <li>
+            <p><m>(4-7i)+(-6+3i)</m></p>
+          </li>
+          <li>
+            <p><m>(-3+5i)-(4-2i)</m></p>
+          </li>
+          <li>
+            <p><m>(2-3i)(-1+4i)</m></p>
+          </li>
+          <li>
+            <p><m>\dfrac{7+i}{2-i}</m></p>
+          </li>
+          <li>
+            <p><m>(-1+2i)^2</m></p>
+          </li>
+          <li>
+            <p><m>(2-i)^2+(-3+2i)</m></p>
+          </li>
+        </ol>
+      </p>
+    </example>
+  </subsection>
+
+  <subsection xml:id="frfu-real-recursion">
+    <title>Real Number Recursion</title>
+
+    <example xml:id="frfu-ex-triple">
+      <title>Tripling and Subtracting</title>
+      <p>Starting with <m>z_0=2</m>, use <m>z_{n+1}=3z_n-2</m> to calculate the next four terms.</p>
+      <p>
+        <ol marker="(a)" cols="2">
+          <li><p><m>z_1=</m></p></li>
+          <li><p><m>z_2=</m></p></li>
+          <li><p><m>z_3=</m></p></li>
+          <li><p><m>z_4=</m></p></li>
+        </ol>
+      </p>
+    </example>
+
+    <example xml:id="frfu-ex-halving">
+      <title>Subtracting Half the Previous Term</title>
+      <p>Start with <m>z_0=10</m> and use <m>z_{n+1}=3-\dfrac{z_n}{2}</m>. Calculate the next six terms.</p>
+      
+      <p>
+        <ol marker="(a)" cols="2">
+          <li><p><m>z_1=</m></p></li>
+          <li><p><m>z_2=</m></p></li>
+          <li><p><m>z_3=</m></p></li>
+          <li><p><m>z_4=</m></p></li>
+          <li><p><m>z_5=</m></p></li>
+          <li><p><m>z_6=</m></p></li>
+        </ol>
+      </p>
+      <p>What value do the terms appear to approach?</p>
+    </example>
+  </subsection>
+
+  <subsection xml:id="frfu-complex-recursion">
+    <title>Complex Number Recursion</title>
+
+    <example xml:id="frfu-ex-complex-multiplier">
+      <title>Multiplying by <m>1+i</m></title>
+      <p>Start with <m>z_0=2-i</m> and use <m>z_{n+1}=(1+i)z_n-1</m>. Calculate the next four terms and write them in <m>a+bi</m> form.</p>
+      <p>
+        <ol marker="(a)" cols="2">
+          <li><p><m>z_1=</m></p></li>
+          <li><p><m>z_2=</m></p></li>
+          <li><p><m>z_3=</m></p></li>
+          <li><p><m>z_4=</m></p></li>
+        </ol>
+      </p>
+    </example>
+
+    <example xml:id="frfu-ex-complex-repeat">
+      <title>Predicting the Next Term</title>
+      <p>Start with <m>z_0=1+2i</m> and use <m>z_{n+1}=1-iz_n</m>. Calculate the next four terms.</p>
+      <p>
+        <ol marker="(a)" cols="2">
+          <li><p><m>z_1=</m></p></li>
+          <li><p><m>z_2=</m></p></li>
+          <li><p><m>z_3=</m></p></li>
+          <li><p><m>z_4=</m></p></li>
+        </ol>
+      </p>
+    </example>
+  </subsection>
+
+  <subsection xml:id="frfu-mandelbrot">
+    <title>Calculating Mandelbrot Sequences</title>
+
+    <example xml:id="frfu-ex-mandelbrot-real">
+      <title>A Real Parameter</title>
+      <p>Use the Mandelbrot rule <m>z_{n+1}=z_n^2+c</m> with <m>z_0=0</m> and <m>c=-1</m>. Calculate the first four terms after <m>z_0</m>.</p>
+      <p>
+        <ol marker="(a)" cols="2">
+          <li><p><m>z_1=</m></p></li>
+          <li><p><m>z_2=</m></p></li>
+          <li><p><m>z_3=</m></p></li>
+          <li><p><m>z_4=</m></p></li>
+        </ol>
+      </p>
+    </example>
+
+    <example xml:id="frfu-ex-mandelbrot-complex">
+      <title>Changing the Parameter by <m>i</m></title>
+      <p>Start again with <m>z_0=0</m>. Keep the rule <m>z_{n+1}=z_n^2+c</m> and change the parameter to <m>c=-1+i</m>. Calculate the first four terms after <m>z_0</m>.</p>
+      <p>
+        <ol marker="(a)" cols="2">
+          <li><p><m>z_1=</m></p></li>
+          <li><p><m>z_2=</m></p></li>
+          <li><p><m>z_3=</m></p></li>
+          <li><p><m>z_4=</m></p></li>
+        </ol>
+      </p>
+    </example>
+  </subsection>
+
+  <subsection xml:id="frfu-orbits">
+    <title>Investigating Orbits with the Mandelbrot Applet</title>
+
+    <example xml:id="frfu-ex-orbits-low">
+      <title>Two Parameters with Imaginary Part <m>0.10</m></title>
+      <p>Open the <url href="https://complex-analysis.com/content/mandelbrot_set.html">Mandelbrot iteration-orbit applet</url> under <q>Constructing the Mandelbrot set</q>. The movable point represents <m>c</m> in our notation. Drag it as close as you can to each of the coordinates below.</p>
+      <p>For each orbit, decide whether the later points appear to escape, approach a fixed value, or approach a periodic cycle. Describe what you see. If there is a cycle, give its period.</p>
+      <p>
+        <ol marker="(a)">
+          <li>
+            <p><m>c=-0.20+0.10i</m></p>
+          </li>
+          <li>
+            <p><m>c=-1.05+0.10i</m></p>
+          </li>
+          <li>
+            <p><m>c=-0.10+0.75i</m></p>
+          </li>
+          <li>
+            <p><m>c=0.40+0.75i</m></p>
+          </li>
+        </ol>
+      </p>
+    </example>
+  </subsection>
+</section>

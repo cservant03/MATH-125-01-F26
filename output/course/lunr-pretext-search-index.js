@@ -3320,6 +3320,87 @@ var ptx_lunr_docs = [
   "number": "378",
   "title": "Mandelbrot Set.",
   "body": " Mandelbrot Set     "
+},
+{
+  "id": "course-notes-21",
+  "level": "1",
+  "url": "course-notes-21.html",
+  "type": "Section",
+  "number": "",
+  "title": "Fractals Follow-Up",
+  "body": " Fractals Follow-Up   Complex Number Calculations   Operations with Complex Numbers  Evaluate each expression. Give exact answers in form.                         Real Number Recursion   Tripling and Subtracting  Starting with , use to calculate the next four terms.            Subtracting Half the Previous Term  Start with and use . Calculate the next six terms.            What value do the terms appear to approach?     Complex Number Recursion   Multiplying by  Start with and use . Calculate the next four terms and write them in form.            Predicting the Next Term  Start with and use . Calculate the next four terms.             Calculating Mandelbrot Sequences   A Real Parameter  Use the Mandelbrot rule with and . Calculate the first four terms after .            Changing the Parameter by  Start again with . Keep the rule and change the parameter to . Calculate the first four terms after .             Investigating Orbits with the Mandelbrot Applet   Two Parameters with Imaginary Part  Open the Mandelbrot iteration-orbit applet under Constructing the Mandelbrot set . The movable point represents in our notation. Drag it as close as you can to each of the coordinates below.  For each orbit, decide whether the later points appear to escape, approach a fixed value, or approach a periodic cycle. Describe what you see. If there is a cycle, give its period.                    "
+},
+{
+  "id": "frfu-ex-complex-calculations",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-complex-calculations",
+  "type": "Example",
+  "number": "379",
+  "title": "Operations with Complex Numbers.",
+  "body": " Operations with Complex Numbers  Evaluate each expression. Give exact answers in form.                      "
+},
+{
+  "id": "frfu-ex-triple",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-triple",
+  "type": "Example",
+  "number": "380",
+  "title": "Tripling and Subtracting.",
+  "body": " Tripling and Subtracting  Starting with , use to calculate the next four terms.          "
+},
+{
+  "id": "frfu-ex-halving",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-halving",
+  "type": "Example",
+  "number": "381",
+  "title": "Subtracting Half the Previous Term.",
+  "body": " Subtracting Half the Previous Term  Start with and use . Calculate the next six terms.            What value do the terms appear to approach?  "
+},
+{
+  "id": "frfu-ex-complex-multiplier",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-complex-multiplier",
+  "type": "Example",
+  "number": "382",
+  "title": "Multiplying by <span class=\"process-math\">\\(1+i\\)<\/span>.",
+  "body": " Multiplying by  Start with and use . Calculate the next four terms and write them in form.          "
+},
+{
+  "id": "frfu-ex-complex-repeat",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-complex-repeat",
+  "type": "Example",
+  "number": "383",
+  "title": "Predicting the Next Term.",
+  "body": " Predicting the Next Term  Start with and use . Calculate the next four terms.          "
+},
+{
+  "id": "frfu-ex-mandelbrot-real",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-mandelbrot-real",
+  "type": "Example",
+  "number": "384",
+  "title": "A Real Parameter.",
+  "body": " A Real Parameter  Use the Mandelbrot rule with and . Calculate the first four terms after .          "
+},
+{
+  "id": "frfu-ex-mandelbrot-complex",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-mandelbrot-complex",
+  "type": "Example",
+  "number": "385",
+  "title": "Changing the Parameter by <span class=\"process-math\">\\(i\\)<\/span>.",
+  "body": " Changing the Parameter by  Start again with . Keep the rule and change the parameter to . Calculate the first four terms after .          "
+},
+{
+  "id": "frfu-ex-orbits-low",
+  "level": "2",
+  "url": "course-notes-21.html#frfu-ex-orbits-low",
+  "type": "Example",
+  "number": "386",
+  "title": "Two Parameters with Imaginary Part <span class=\"process-math\">\\(0.10\\)<\/span>.",
+  "body": " Two Parameters with Imaginary Part  Open the Mandelbrot iteration-orbit applet under Constructing the Mandelbrot set . The movable point represents in our notation. Drag it as close as you can to each of the coordinates below.  For each orbit, decide whether the later points appear to escape, approach a fixed value, or approach a periodic cycle. Describe what you see. If there is a cycle, give its period.                  "
 }
 ]
 
